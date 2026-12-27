@@ -1,6 +1,6 @@
 # ThatYear · 通鉴寰宇 — Open Parallel World History Atlas (2070 BCE – 1911 CE)
 
-> Updated `2026-12-27 09:31 UTC` · **38,731** classical annal entries (646 volumes, 7.26M chars) · Cached translations: `Live AI` · 100% Wikidata QID verified.
+> Updated `2026-12-27 09:38 UTC` · **38,731** classical annal entries (646 volumes, 7.26M chars) · Cached translations: `525` · 100% Wikidata QID verified.
 
 ## Explore Live Interactive Maps
 - 🌍 **[Parallel Chronology (EN)](https://thatyear.net/en/)** · **[中文通鉴主页](https://thatyear.net/)**
